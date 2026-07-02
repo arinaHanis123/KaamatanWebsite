@@ -20,7 +20,7 @@ export default function SumazauHero() {
               <div className="badge badge-outline border-[#4A5F3F] text-[#4A5F3F]">
                 Traditional Dance
               </div>
-              <h1 className="kaamatan-title card-title mt-2 text-5xl text-[#1F2937] sm:text-6xl">
+              <h1 className="kaamatan-title page-hero-title mt-2 text-5xl font-bold !text-[#3B4A2F] sm:text-6xl">
                 Sumazau
               </h1>
               <p className="site-subtext">
