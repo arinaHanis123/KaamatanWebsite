@@ -31,13 +31,10 @@ export default function Explore() {
         style={{ backgroundImage: `url(${sum})` }}
       >
         <div className="absolute inset-0 bg-black/45" />
-        <div className="site-container relative z-10 text-center text-white">
+        <div className="site-container relative z-10 flex flex-col items-center text-center text-white">
           <div className="badge badge-outline border-white/50 text-white">Cultural Journey</div>
           <h1 className="page-hero-title mt-4 text-5xl font-bold !text-white sm:text-6xl">Explore Kaamatan</h1>
-          <p
-            className="mx-auto mt-4 max-w-2xl text-lg text-white/90"
-            style={{ position: 'absolute', left: '68px', top: '105px' }}
-          >
+          <p className="site-subtext mx-auto mt-4 max-w-2xl text-center !text-white/90">
             A guided look at the traditions, stories, and celebrations of the harvest festival.
           </p>
         </div>
