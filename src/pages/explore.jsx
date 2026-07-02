@@ -33,8 +33,11 @@ export default function Explore() {
         <div className="absolute inset-0 bg-black/45" />
         <div className="site-container relative z-10 text-center text-white">
           <div className="badge badge-outline border-white/50 text-white">Cultural Journey</div>
-          <h1 className="mt-4 text-5xl font-bold sm:text-6xl">Explore Kaamatan</h1>
-          <p className="mx-auto mt-4 max-w-2xl text-lg text-white/90">
+          <h1 className="page-hero-title mt-4 text-5xl font-bold !text-white sm:text-6xl">Explore Kaamatan</h1>
+          <p
+            className="mx-auto mt-4 max-w-2xl text-lg text-white/90"
+            style={{ position: 'absolute', left: '68px', top: '105px' }}
+          >
             A guided look at the traditions, stories, and celebrations of the harvest festival.
           </p>
         </div>
@@ -42,7 +45,7 @@ export default function Explore() {
 
       <section className="site-section">
         <div className="site-container max-w-5xl">
-          <div role="tablist" className="tabs tabs-boxed mx-auto mb-10 w-fit bg-neutral-100 p-1">
+          <div role="tablist" className="tabs tabs-boxed mx-auto mb-10 w-fit bg-[#E8E3D8] p-1">
             {[
               { id: 'overview', label: 'Overview' },
               { id: 'legend', label: 'Legend' },
@@ -52,7 +55,11 @@ export default function Explore() {
                 key={tab.id}
                 type="button"
                 role="tab"
-                className={`tab rounded-lg px-6 ${activeTab === tab.id ? 'tab-active bg-[#3B4A2F] text-white' : ''}`}
+                className={`tab rounded-lg px-6 font-medium transition ${
+                  activeTab === tab.id
+                    ? 'tab-active bg-[#3B4A2F] text-white'
+                    : 'bg-transparent text-[#5B4636] hover:bg-[#F5EFE4] hover:text-[#3B4A2F]'
+                }`}
                 onClick={() => setActiveTab(tab.id)}
               >
                 {tab.label}
@@ -61,7 +68,7 @@ export default function Explore() {
           </div>
 
           {activeTab === 'overview' && (
-            <div>
+            <div className="mx-auto max-w-3xl text-center">
               <h2 className="site-heading">About the Festival</h2>
               <p className="site-subtext mt-6">
                 The Kaamatan Festival is a traditional harvest celebration observed by the Kadazan-Dusun
