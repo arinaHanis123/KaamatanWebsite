@@ -21,10 +21,10 @@ export default function Sulam() {
   return (
     <PageLayout>
       <section className="site-section">
-        <div className="site-container text-center">
+        <div className="site-container flex flex-col items-center text-center">
           <div className="badge badge-outline border-emerald-600 text-emerald-800">SULAM Project Team</div>
-          <h1 className="site-heading mt-3">Meet the Creators</h1>
-          <p className="site-subtext mx-auto mt-4 max-w-2xl">
+          <h1 className="site-heading mt-3 text-center">Meet the Creators</h1>
+          <p className="site-subtext mx-auto mt-4 max-w-2xl text-center">
             This website was created as a cultural learning project about the Kaamatan Festival.
             Each team member contributed a section exploring a different part of Kadazan-Dusun heritage.
           </p>
